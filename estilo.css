@@ -1,0 +1,90 @@
+ h1 {
+     color: limegreen;
+     font-family: 'Times New Roman', serif;
+     font-size: 28px;
+     text-align: justify;
+     margin-left: 10%;
+     margin-right: 10%;
+
+
+ }
+
+ h2 {
+     color: limegreen;
+     font-family: 'Times New Roman', serif;
+     font-size: 22px;
+     margin-left: 10%;
+     margin-right: 10%;
+
+
+
+ }
+
+ p {
+     font-family: "Arial", sans-serif;
+     font-size: 14px;
+     text-align: justify;
+     margin-left: 10%;
+     margin-right: 10%;
+ }
+
+ .iw {
+     max-width: 600px;
+     margin: 40px auto;
+     text-align: justify;
+     font-style: italic;
+ }
+
+ .vs {
+     padding: 10px;
+     border: 3px, solid, limegreen;
+     background-image: url(imagens/fundo.png);
+     margin-left: 10%;
+     margin-right: 10%;
+
+ }
+
+ ul,
+ ol {
+     text-align: justify;
+     margin-left: 10%;
+    
+ }
+
+ .conteiner {
+     text-align: center;
+ }
+
+ .figuras {
+     text-align: center;
+     border: 8px solid limegreen;
+     display: inline-block;
+     width: auto;
+     height: auto;
+ }
+
+ table {
+     border-collapse: collapse;
+     margin: auto;
+
+ }
+
+ thead {
+     background-color: gray;
+     color: white;
+
+ }
+
+ td,
+ th {
+     text-align: center;
+     border: 1px, solid, black;
+     padding-left: 60px;
+     padding-right: 60px;
+ }
+
+ .lojinha {
+     background-image: url(imagens/desenho-loucao.jpg);
+     background-repeat: no-repeat;
+     min-height: 100%;
+ }
